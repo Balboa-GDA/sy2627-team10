@@ -4,6 +4,7 @@ _Change this to your studio and game names. Then change the About box too: on yo
 
 - **▶ Play our game:** https://balboa-gda.github.io/sy2627-team10/
 - **📋 Our board:** https://github.com/orgs/balboa-gda/projects/14
+- **🎨 Our mood board and concept art:** https://padlet.com/SFUSD/sy2627-team-10-mood-board-s026sdd59mtkxe0eudev
 - **🧱 Starting your greybox?** Open [GREYBOX-START.md](GREYBOX-START.md)
 - **🎤 Our presentation deck:** _add the link here in spring_
 
